@@ -1,0 +1,4 @@
+aiohttp==3.9.3
+beautifulsoup4==4.12.3
+SQLAlchemy==2.0.28
+greenlet==3.0.3
